@@ -12,6 +12,7 @@ You can subscribe to his personal blog by RSS: [All posts](https://feeds.thejesh
 
 ## Recent Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Making Peace with Vertical Videos](https://thejeshgn.com/2026/12/03/making-peace-with-vertical-videos/)
 - [Trying Shruti: Kannada Speech-to-Text That Runs in the Browser](https://thejeshgn.com/2026/12/02/trying-shruti-kannada-speech-to-text-that-runs-in-the-browser/)
 - [Small Tweaks to Quickemu](https://thejeshgn.com/2026/12/01/small-tweaks-to-quickemu/)
 - [Weekly Notes 48/2026](https://thejeshgn.com/2026/11/27/weekly-notes-48-2026/)
@@ -19,5 +20,4 @@ You can subscribe to his personal blog by RSS: [All posts](https://feeds.thejesh
 - [Weekly Notes 46/2026](https://thejeshgn.com/2026/11/13/weekly-notes-46-2026/)
 - [Weekly Notes 45/2026](https://thejeshgn.com/2026/11/06/weekly-notes-45-2026/)
 - [Weekly Notes 44/2026](https://thejeshgn.com/2026/10/30/weekly-notes-44-2026/)
-- [A Public Reticulum Backbone Interface in India](https://thejeshgn.com/2026/10/26/a-public-reticulum-backbone-interface-in-india/)
 <!-- BLOG-POST-LIST:END -->
