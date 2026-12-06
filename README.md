@@ -12,6 +12,7 @@ You can subscribe to his personal blog by RSS: [All posts](https://feeds.thejesh
 
 ## Recent Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Attacked for Doing the Election Commission’s Job](https://thejeshgn.com/2026/12/05/attacked-for-doing-the-election-commissions-job/)
 - [Weekly Notes 49/2026](https://thejeshgn.com/2026/12/04/weekly-notes-49-2026/)
 - [Making Peace with Vertical Videos](https://thejeshgn.com/2026/12/03/making-peace-with-vertical-videos/)
 - [Trying Shruti: Kannada Speech-to-Text That Runs in the Browser](https://thejeshgn.com/2026/12/02/trying-shruti-kannada-speech-to-text-that-runs-in-the-browser/)
@@ -19,5 +20,4 @@ You can subscribe to his personal blog by RSS: [All posts](https://feeds.thejesh
 - [Weekly Notes 48/2026](https://thejeshgn.com/2026/11/27/weekly-notes-48-2026/)
 - [Weekly Notes 47/2026](https://thejeshgn.com/2026/11/20/weekly-notes-47-2026/)
 - [Weekly Notes 46/2026](https://thejeshgn.com/2026/11/13/weekly-notes-46-2026/)
-- [Weekly Notes 45/2026](https://thejeshgn.com/2026/11/06/weekly-notes-45-2026/)
 <!-- BLOG-POST-LIST:END -->
