@@ -12,6 +12,7 @@ You can subscribe to his personal blog by RSS: [All posts](https://feeds.thejesh
 
 ## Recent Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [My Investing Journey and Warren Buffett](https://thejeshgn.com/2026/12/06/my-investing-journey-and-warren-buffett/)
 - [Attacked for Doing the Election Commission’s Job](https://thejeshgn.com/2026/12/05/attacked-for-doing-the-election-commissions-job/)
 - [Weekly Notes 49/2026](https://thejeshgn.com/2026/12/04/weekly-notes-49-2026/)
 - [Making Peace with Vertical Videos](https://thejeshgn.com/2026/12/03/making-peace-with-vertical-videos/)
@@ -19,5 +20,4 @@ You can subscribe to his personal blog by RSS: [All posts](https://feeds.thejesh
 - [Small Tweaks to Quickemu](https://thejeshgn.com/2026/12/01/small-tweaks-to-quickemu/)
 - [Weekly Notes 48/2026](https://thejeshgn.com/2026/11/27/weekly-notes-48-2026/)
 - [Weekly Notes 47/2026](https://thejeshgn.com/2026/11/20/weekly-notes-47-2026/)
-- [Weekly Notes 46/2026](https://thejeshgn.com/2026/11/13/weekly-notes-46-2026/)
 <!-- BLOG-POST-LIST:END -->
