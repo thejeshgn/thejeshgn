@@ -12,6 +12,7 @@ You can subscribe to his personal blog by RSS: [All posts](https://feeds.thejesh
 
 ## Recent Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Love Tau ❤️ Two Times Pi](https://thejeshgn.com/2026/12/09/love-tau-two-times-pi/)
 - [Custom Luggage Tags](https://thejeshgn.com/2026/12/08/custom-luggage-tags/)
 - [Taste, Judgement and Accountability](https://thejeshgn.com/2026/12/07/taste-judgement-and-accountability/)
 - [My Investing Journey and Warren Buffett](https://thejeshgn.com/2026/12/06/my-investing-journey-and-warren-buffett/)
@@ -19,5 +20,4 @@ You can subscribe to his personal blog by RSS: [All posts](https://feeds.thejesh
 - [Weekly Notes 49/2026](https://thejeshgn.com/2026/12/04/weekly-notes-49-2026/)
 - [Making Peace with Vertical Videos](https://thejeshgn.com/2026/12/03/making-peace-with-vertical-videos/)
 - [Trying Shruti: Kannada Speech-to-Text That Runs in the Browser](https://thejeshgn.com/2026/12/02/trying-shruti-kannada-speech-to-text-that-runs-in-the-browser/)
-- [Small Tweaks to Quickemu](https://thejeshgn.com/2026/12/01/small-tweaks-to-quickemu/)
 <!-- BLOG-POST-LIST:END -->
