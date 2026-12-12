@@ -12,6 +12,7 @@ You can subscribe to his personal blog by RSS: [All posts](https://feeds.thejesh
 
 ## Recent Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Weekly Notes 50/2026](https://thejeshgn.com/2026/12/11/weekly-notes-50-2026/)
 - [Review: Wacaco Nanopresso](https://thejeshgn.com/2026/12/10/review-wacaco-nanopresso/)
 - [Love Tau ❤️ Two Times Pi](https://thejeshgn.com/2026/12/09/love-tau-two-times-pi/)
 - [Custom Luggage Tags](https://thejeshgn.com/2026/12/08/custom-luggage-tags/)
@@ -19,5 +20,4 @@ You can subscribe to his personal blog by RSS: [All posts](https://feeds.thejesh
 - [My Investing Journey and Warren Buffett](https://thejeshgn.com/2026/12/06/my-investing-journey-and-warren-buffett/)
 - [Attacked for Doing the Election Commission’s Job](https://thejeshgn.com/2026/12/05/attacked-for-doing-the-election-commissions-job/)
 - [Weekly Notes 49/2026](https://thejeshgn.com/2026/12/04/weekly-notes-49-2026/)
-- [Making Peace with Vertical Videos](https://thejeshgn.com/2026/12/03/making-peace-with-vertical-videos/)
 <!-- BLOG-POST-LIST:END -->
