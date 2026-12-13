@@ -12,6 +12,7 @@ You can subscribe to his personal blog by RSS: [All posts](https://feeds.thejesh
 
 ## Recent Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Test ride to Horsley Hills](https://thejeshgn.com/2026/12/12/test-ride-to-horsley-hills/)
 - [Weekly Notes 50/2026](https://thejeshgn.com/2026/12/11/weekly-notes-50-2026/)
 - [Review: Wacaco Nanopresso](https://thejeshgn.com/2026/12/10/review-wacaco-nanopresso/)
 - [Love Tau ❤️ Two Times Pi](https://thejeshgn.com/2026/12/09/love-tau-two-times-pi/)
@@ -19,5 +20,4 @@ You can subscribe to his personal blog by RSS: [All posts](https://feeds.thejesh
 - [Taste, Judgement and Accountability](https://thejeshgn.com/2026/12/07/taste-judgement-and-accountability/)
 - [My Investing Journey and Warren Buffett](https://thejeshgn.com/2026/12/06/my-investing-journey-and-warren-buffett/)
 - [Attacked for Doing the Election Commission’s Job](https://thejeshgn.com/2026/12/05/attacked-for-doing-the-election-commissions-job/)
-- [Weekly Notes 49/2026](https://thejeshgn.com/2026/12/04/weekly-notes-49-2026/)
 <!-- BLOG-POST-LIST:END -->
