@@ -12,6 +12,7 @@ You can subscribe to his personal blog by RSS: [All posts](https://feeds.thejesh
 
 ## Recent Blog posts
 <!-- BLOG-POST-LIST:START -->
+- [Weekly Notes 51/2026](https://thejeshgn.com/2026/12/18/weekly-notes-51-2026/)
 - [Let’s Go Vroom!](https://thejeshgn.com/2026/12/14/lets-go-vroom/)
 - [Review: BIBURY 2045B Multitool Pliers](https://thejeshgn.com/2026/12/13/review-bibury-2045b-multitool-pliers/)
 - [Test ride to Horsley Hills](https://thejeshgn.com/2026/12/12/test-ride-to-horsley-hills/)
@@ -19,5 +20,4 @@ You can subscribe to his personal blog by RSS: [All posts](https://feeds.thejesh
 - [Review: Wacaco Nanopresso](https://thejeshgn.com/2026/12/10/review-wacaco-nanopresso/)
 - [Love Tau ❤️ Two Times Pi](https://thejeshgn.com/2026/12/09/love-tau-two-times-pi/)
 - [Custom Luggage Tags](https://thejeshgn.com/2026/12/08/custom-luggage-tags/)
-- [Taste, Judgement and Accountability](https://thejeshgn.com/2026/12/07/taste-judgement-and-accountability/)
 <!-- BLOG-POST-LIST:END -->
